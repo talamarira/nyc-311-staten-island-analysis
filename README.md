@@ -1,6 +1,6 @@
 # Staten Island 311 Service Requests Analysis (2025)
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Overview
 Analysis of 134,324 NYC 311 service requests from Staten Island in 2025, covering complaint types, seasonal trends, request channels, and resolution times by agency. Built with Python, SQL, and Power BI.
