@@ -26,9 +26,9 @@ Python (pandas), SQL (SQLite, DB Browser), Power BI, Jupyter Notebook
 3. **Visualize (Power BI):** Dashboard with KPI cards and six charts.
 
 ## Files
-- `311_cleaning.ipynb`: cleaning code
+- `311REQ.ipynb`: cleaning code
 - `queries.sql`: SQL queries
-- `311_dashboard.pbix` and PDF: dashboard
+- `311StatenIsland.pbix` and PDF: dashboard
 - `data/`: query result CSVs
 
 ## Data Source
